@@ -728,6 +728,17 @@
       "packPaymentDescription": "Found a {planType} payment ({paymentId}) from {date} but no corresponding pack record exists.",
       "createPackRecord": "Create Pack Record",
       "paymentRecords": "Payment Records",
+      "newPayment": "New payment",
+      "noPlan": "No plan selected",
+      "monthlyPlan": "Monthly fee",
+      "newPaymentSuccess": "Payment record created",
+      "newPaymentErrors": {
+        "duplicate": "A payment already exists for this month with the same plan.",
+        "learning": "Learning athletes have payments from September to June only.",
+        "forbidden": "You do not have permission to create payments. Sign in again as an administrator.",
+        "invalid": "Check the selected athlete, month and plan.",
+        "unavailable": "Could not create the payment. Please try again."
+      },
       "paymentHistory": "Payment history for {athleteName}",
       "season": "Season",
       "generateSeason": "Generate season",

@@ -728,6 +728,17 @@
       "packPaymentDescription": "Foi encontrado um pagamento {planType} ({paymentId}) de {date} mas não existe registo de pack correspondente.",
       "createPackRecord": "Criar Registo de Pack",
       "paymentRecords": "Registos de Pagamento",
+      "newPayment": "Novo pagamento",
+      "noPlan": "Sem plano definido",
+      "monthlyPlan": "Mensalidade",
+      "newPaymentSuccess": "Registo de pagamento criado",
+      "newPaymentErrors": {
+        "duplicate": "Já existe um pagamento neste mês com o mesmo plano.",
+        "learning": "Os alunos learning têm pagamentos apenas de Setembro a Junho.",
+        "forbidden": "Não tem permissão para criar pagamentos. Volte a entrar como administrador.",
+        "invalid": "Verifique o atleta, o mês e o plano selecionados.",
+        "unavailable": "Não foi possível criar o pagamento. Tente novamente."
+      },
       "paymentHistory": "Histórico de pagamento para {athleteName}",
       "season": "Época desportiva",
       "generateSeason": "Gerar época",

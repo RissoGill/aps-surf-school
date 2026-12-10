@@ -18,6 +18,7 @@ import AppFooter from "@/components/shared/AppFooter";
 import { z } from "zod";
 import { useLanguage } from "@/i18n/LanguageContext";
 import PriorBalanceCard from "@/components/admin/PriorBalanceCard";
+import NewPaymentDialog from "@/components/admin/NewPaymentDialog";
 
 interface Payment {
   payment_id: string;
@@ -1026,6 +1027,18 @@ const PaymentManagement = () => {
                 <CardDescription>
                   {t('admin.paymentManagement.paymentHistory').replace('{athleteName}', `${selectedAthlete.first_name} ${selectedAthlete.last_name}`)}
                 </CardDescription>
+                {(userRole === 'admin' || userRole === 'super_admin') && (
+                  <div className="flex pt-2">
+                    <NewPaymentDialog
+                      key={`${selectedAthlete.athlete_id}-${selectedSeason}`}
+                      athleteId={selectedAthlete.athlete_id}
+                      athleteName={`${selectedAthlete.first_name} ${selectedAthlete.last_name}`}
+                      surfLevel={selectedAthlete.surf_level}
+                      seasonStart={selectedSeason}
+                      getUserId={() => getNormalizedAdminSession()?.resolvedUserId}
+                    />
+                  </div>
+                )}
               </CardHeader>
 
 
