@@ -28,6 +28,7 @@ export type Database = {
           target_type: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -86,6 +87,7 @@ export type Database = {
           trainings_per_week: number | null
           transport: boolean | null
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           athlete_id: string
@@ -159,6 +161,7 @@ export type Database = {
           status: string
           videos: string | null
         }
+        ComputedFields: never
         Insert: {
           athlete_id?: string | null
           beach_location?: string | null
@@ -210,6 +213,7 @@ export type Database = {
           local: string | null
           nome_campeonato: string | null
         }
+        ComputedFields: never
         Insert: {
           categoria?: string | null
           data_fim?: string | null
@@ -236,6 +240,7 @@ export type Database = {
           campeonato_id: number | null
           id: string
         }
+        ComputedFields: never
         Insert: {
           athlete_id?: string | null
           campeonato_id?: number | null
@@ -275,6 +280,7 @@ export type Database = {
           phone: number | null
           status: boolean | null
         }
+        ComputedFields: never
         Insert: {
           auth_uid?: string | null
           coach_id: string
@@ -311,6 +317,7 @@ export type Database = {
           updated_at: string
           uploaded_by: string | null
         }
+        ComputedFields: never
         Insert: {
           category?: string
           coach_id?: string | null
@@ -344,6 +351,7 @@ export type Database = {
           sender_id: string
           sender_type: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string
@@ -383,6 +391,7 @@ export type Database = {
           subject: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           coach_id: string
           created_at?: string
@@ -421,6 +430,7 @@ export type Database = {
           payment_year: number
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           amount: number
           coach_id: string
@@ -461,6 +471,7 @@ export type Database = {
           local: string | null
           nome_estagio: string | null
         }
+        ComputedFields: never
         Insert: {
           data_fim?: string | null
           data_inicio?: string | null
@@ -483,6 +494,7 @@ export type Database = {
           estagios_id: number | null
           id: string
         }
+        ComputedFields: never
         Insert: {
           athlete_id?: string | null
           estagios_id?: number | null
@@ -523,6 +535,7 @@ export type Database = {
           sub_subcategory: string | null
           subcategory: string | null
         }
+        ComputedFields: never
         Insert: {
           amount: number
           category?: string | null
@@ -559,6 +572,7 @@ export type Database = {
           last_name: string | null
           phone: string | null
         }
+        ComputedFields: never
         Insert: {
           auth_uid: string
           created_at?: string | null
@@ -593,6 +607,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -631,6 +646,7 @@ export type Database = {
           total_tokens: string | null
           used_tokens: string | null
         }
+        ComputedFields: never
         Insert: {
           active?: boolean | null
           athlete_id: string
@@ -681,6 +697,7 @@ export type Database = {
           status: string | null
           year: number | null
         }
+        ComputedFields: never
         Insert: {
           amount_due?: number | null
           amount_paid?: number | null
@@ -731,6 +748,7 @@ export type Database = {
           notes: string | null
           payment_date: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           athlete_id: string
@@ -768,6 +786,7 @@ export type Database = {
           invoice_number: string | null
           type: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           athlete_id: string
@@ -807,6 +826,7 @@ export type Database = {
           sub_subcategory: string | null
           subcategory: string | null
         }
+        ComputedFields: never
         Insert: {
           amount: number
           category?: string | null
@@ -840,6 +860,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string
@@ -868,6 +889,7 @@ export type Database = {
           guardian_role: string | null
           id: number
         }
+        ComputedFields: never
         Insert: {
           admin_id?: string | null
           admin_password?: string | null
